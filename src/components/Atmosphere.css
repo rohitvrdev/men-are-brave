@@ -1,0 +1,46 @@
+.star-field,
+.floating-motes {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.star-dot {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(246, 239, 228, 0.92);
+  box-shadow: 0 0 8px rgba(246, 239, 228, 0.45);
+  animation-name: twinkle;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+.star-dot--warm {
+  background: rgba(226, 200, 157, 0.95);
+  box-shadow: 0 0 10px rgba(201, 164, 108, 0.55);
+}
+
+.mote-dot {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0;
+  animation-name: driftUp;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+.mote-dot--gold {
+  background: radial-gradient(circle, rgba(226, 200, 157, 0.95), rgba(201, 164, 108, 0.1));
+  box-shadow: 0 0 10px rgba(201, 164, 108, 0.35);
+}
+
+.mote-dot--rose {
+  background: radial-gradient(circle, rgba(217, 191, 195, 0.95), rgba(184, 140, 146, 0.08));
+  box-shadow: 0 0 10px rgba(184, 140, 146, 0.32);
+}
+
+.mote-dot--paper {
+  background: radial-gradient(circle, rgba(168, 134, 92, 0.42), transparent);
+}
